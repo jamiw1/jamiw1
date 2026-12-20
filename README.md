@@ -6,7 +6,7 @@ i'm 17
 
 i make music players and other related music projects
 
-i mainly develop on and for Windows, using .NET/C# with WinUI 3, and some C++
+i mainly develop on and for Windows, using .NET/C# with WinUI 3, and some C++, Vue, C, and Zig
 
 also blog about some stuff (namely Moonrise and other technical things i find interesting) on https://blog.isuckat.dev/
 
